@@ -8,7 +8,7 @@ A modern and responsive café website designed to showcase a coffee shop, its me
 
 ## 📸 Screenshots
 
-Add your website screenshots here. ![Uploading brew-bean-preview.png…]()
+Add your website screenshots here ![Brew & Bean Website Preview](images/brew-bean-preview.png)
 
 
 
