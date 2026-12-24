@@ -4,11 +4,12 @@ A modern and responsive café website designed to showcase a coffee shop, its me
 
 ## 🌐 Live Demo
 
-[Visit Brew & Bean](PASTE_YOUR_LIVE_WEBSITE_LINK_HERE)
+[Visit Brew & Bean]https://krishnesha.github.io/brew-and-bean/
 
 ## 📸 Screenshots
 
-Add your website screenshots here.
+Add your website screenshots here. ![Uploading brew-bean-preview.png…]()
+
 
 ## ✨ Features
 
